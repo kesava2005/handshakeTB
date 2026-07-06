@@ -23,4 +23,3 @@ There are a few small things to get right:
    one that appeared first in the log. Just the path itself, no
    query string, no fragment, no method.
 
-That's the whole task.
